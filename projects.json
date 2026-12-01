@@ -1,0 +1,542 @@
+[
+  {
+    "id": "forecast",
+    "slug": "forecast",
+    "collection": "analytics",
+    "status": "published",
+    "title": {
+      "en": "Demand Intelligence & Forecasting",
+      "es": "Inteligencia de demanda y pronósticos"
+    },
+    "category": {
+      "en": "Demand forecasting",
+      "es": "Pronóstico de demanda"
+    },
+    "description": {
+      "en": "I compared three forecasting approaches over 811 products and 52 indexed weeks to see whether a more complex selection strategy actually improved accuracy.",
+      "es": "Comparé tres enfoques de pronóstico sobre 811 productos y 52 semanas indexadas para comprobar si una estrategia de selección más compleja mejoraba la precisión."
+    },
+    "result": {
+      "en": "Simple exponential smoothing reduced WAPE from 33.73% to 27.45%, an 18.6% relative improvement.",
+      "es": "La suavización exponencial simple redujo el WAPE de 33.73% a 27.45%, una mejora relativa de 18.6%."
+    },
+    "limitations": {
+      "en": "Historical purchased quantities from UCI Sales Transactions Weekly; no real calendar dates or unconstrained demand. Two final forecast origins.",
+      "es": "Cantidades históricas compradas de UCI Sales Transactions Weekly; sin fechas reales ni demanda no restringida. Dos orígenes de evaluación final."
+    },
+    "links": [
+      {
+        "label": {
+          "en": "Read the case",
+          "es": "Leer el caso"
+        },
+        "url": "https://github.com/carlos-segura-mx/demand-intelligence-forecasting"
+      },
+      {
+        "label": {
+          "en": "Explore the dashboard",
+          "es": "Explorar el tablero"
+        },
+        "url": "https://demand-intelligence-forecasting-biexn2j5lhinfwgmdybb2x.streamlit.app/"
+      }
+    ],
+    "media": [],
+    "exhibit_html": "<figure class=\"exhibit\"><h4 data-en=\"Forecast error (WAPE)\" data-es=\"Error de pronóstico (WAPE)\">Forecast error (WAPE)</h4><div class=\"bars\"><div class=\"bar-row secondary\"><span data-en=\"Last value\" data-es=\"Último valor\">Last value</span><div class=\"bar-track\"><i style=\"width:84.3250%\"></i></div><b>33.73%</b></div><div class=\"bar-row\"><span data-en=\"SES\" data-es=\"SES\">SES</span><div class=\"bar-track\"><i style=\"width:68.6250%\"></i></div><b>27.45%</b></div><div class=\"bar-row secondary\"><span data-en=\"ABC/XYZ\" data-es=\"ABC/XYZ\">ABC/XYZ</span><div class=\"bar-track\"><i style=\"width:69.0750%\"></i></div><b>27.63%</b></div></div><div class=\"scale\"><span>0%</span><span>40%</span></div><div class=\"statline\"><div><strong>811</strong><span data-en=\"Products\" data-es=\"Productos\">Products</span></div><div><strong>52</strong><span data-en=\"Weeks\" data-es=\"Semanas\">Weeks</span></div></div><figcaption data-en=\"Source: UCI Sales Transactions Weekly. Final evaluation, W44–W51. Lower is better.\" data-es=\"Fuente: UCI Sales Transactions Weekly. Evaluación final, W44–W51. Menor es mejor.\">Source: UCI Sales Transactions Weekly. Final evaluation, W44–W51. Lower is better.</figcaption></figure>",
+    "review_note": "Existing public repository; external dashboard availability and final visual QA still require verification."
+  },
+  {
+    "id": "wholesale",
+    "slug": "wholesale",
+    "collection": "analytics",
+    "status": "published",
+    "title": {
+      "en": "Wholesale Profitability Optimization",
+      "es": "Optimización de rentabilidad mayorista"
+    },
+    "category": {
+      "en": "Wholesale operations",
+      "es": "Operaciones mayoristas"
+    },
+    "description": {
+      "en": "I modeled four branches and a distribution center to examine how unmet demand, stock allocation and replenishment costs affect profitability.",
+      "es": "Modelé cuatro sucursales y un centro de distribución para examinar cómo la demanda no atendida, la asignación de inventario y los costos de reposición afectan la rentabilidad."
+    },
+    "result": {
+      "en": "The full-year scenario estimated MXN 98,507.45 in incremental contribution before excluded costs.",
+      "es": "El escenario anual estimó $98,507.45 MXN de contribución incremental antes de costos excluidos."
+    },
+    "limitations": {
+      "en": "A simulated business using synthetic 2025 data. Scenario results depend on assumptions and do not represent observed profit or causal impact.",
+      "es": "Negocio simulado con datos sintéticos de 2025. Los resultados dependen de los supuestos y no representan utilidad observada ni impacto causal."
+    },
+    "links": [
+      {
+        "label": {
+          "en": "Read the case",
+          "es": "Leer el caso"
+        },
+        "url": "https://github.com/carlos-segura-mx/wholesale-profitability-optimization"
+      },
+      {
+        "label": {
+          "en": "Explore the dashboard",
+          "es": "Explorar el tablero"
+        },
+        "url": "https://wholesale-profitability-optimization-uenabzltjvquoxm2k5yg2p.streamlit.app/"
+      }
+    ],
+    "media": [],
+    "exhibit_html": "<figure class=\"exhibit\"><h4 data-en=\"Simulated wholesale business\" data-es=\"Negocio mayorista simulado\">Simulated wholesale business</h4><div class=\"mainmetric\">$54.42M</div><div class=\"metriclabel\" data-en=\"Net sales (MXN)\" data-es=\"Ventas netas (MXN)\">Net sales (MXN)</div><div class=\"statline\"><div><strong>33.3%</strong><span data-en=\"Gross margin\" data-es=\"Margen bruto\">Gross margin</span></div><div><strong>94.90%</strong><span data-en=\"Demand fill rate\" data-es=\"Nivel de surtido\">Demand fill rate</span></div></div><figcaption data-en=\"Synthetic 2025 data. Scenario metrics, not actual company performance.\" data-es=\"Datos sintéticos de 2025. Métricas de escenario, no resultados de una empresa real.\">Synthetic 2025 data. Scenario metrics, not actual company performance.</figcaption></figure>",
+    "review_note": "Existing public repository; external dashboard availability and final visual QA still require verification."
+  },
+  {
+    "id": "retail",
+    "slug": "retail",
+    "collection": "analytics",
+    "status": "published",
+    "title": {
+      "en": "Retail Sales & Customer Intelligence",
+      "es": "Inteligencia de ventas y clientes de retail"
+    },
+    "category": {
+      "en": "Retail & customer analytics",
+      "es": "Analítica de retail y clientes"
+    },
+    "description": {
+      "en": "I worked with Online Retail II transactions, applying quality rules, ABC classification, customer summaries and a time-separated basket analysis.",
+      "es": "Trabajé con transacciones de Online Retail II, aplicando controles de calidad, clasificación ABC, resúmenes de clientes y análisis de cesta con separación temporal."
+    },
+    "result": {
+      "en": "The analysis identified 4,234 repeat purchasers among 5,852 identified merchandise customers.",
+      "es": "El análisis identificó 4,234 compradores recurrentes entre 5,852 clientes identificados de mercancía."
+    },
+    "limitations": {
+      "en": "Historical UCI data. Positive line value is not audited revenue. Basket association does not establish causal uplift; no costs or verified inventory are available.",
+      "es": "Datos históricos UCI. El importe positivo de líneas no es ingreso contable auditado. La asociación de cesta no demuestra incremento causal; no hay costos ni inventario verificado."
+    },
+    "links": [
+      {
+        "label": {
+          "en": "Read the case",
+          "es": "Leer el caso"
+        },
+        "url": "https://github.com/carlos-segura-mx/retail-sales-customer-intelligence"
+      },
+      {
+        "label": {
+          "en": "Explore the dashboard",
+          "es": "Explorar el tablero"
+        },
+        "url": "https://retail-sales-customer-intelligence-pyazdmafnsbevcbqpoxmud.streamlit.app/"
+      }
+    ],
+    "media": [],
+    "exhibit_html": "<figure class=\"exhibit\"><h4 data-en=\"Historical retail transactions\" data-es=\"Transacciones históricas de retail\">Historical retail transactions</h4><div class=\"mainmetric\">1,067,371</div><div class=\"metriclabel\" data-en=\"Source transaction lines\" data-es=\"Líneas de transacciones fuente\">Source transaction lines</div><div class=\"statline\"><div><strong>£20.97M</strong><span data-en=\"Positive sale-line value\" data-es=\"Importe positivo de ventas\">Positive sale-line value</span></div><div><strong>2,662</strong><span data-en=\"Screened item pairs\" data-es=\"Pares seleccionados\">Screened item pairs</span></div></div><figcaption data-en=\"Source: UCI Online Retail II. Historical descriptive analysis.\" data-es=\"Fuente: UCI Online Retail II. Análisis histórico descriptivo.\">Source: UCI Online Retail II. Historical descriptive analysis.</figcaption></figure>",
+    "review_note": "Existing public repository; external dashboard availability and final visual QA still require verification."
+  },
+  {
+    "id": "beverage",
+    "slug": "beverage",
+    "collection": "analytics",
+    "status": "published",
+    "title": {
+      "en": "Beverage Commercial Decision Lab",
+      "es": "Laboratorio de decisiones comerciales de bebidas"
+    },
+    "category": {
+      "en": "Pricing & revenue analytics",
+      "es": "Precios y analítica de ingresos"
+    },
+    "description": {
+      "en": "I built a six-product pricing simulator with 104 weeks of synthetic data across 60 outlets to compare volume, revenue and contribution under discount scenarios.",
+      "es": "Construí un simulador de precios para seis productos con 104 semanas de datos sintéticos en 60 puntos de venta para comparar volumen, ingresos y contribución bajo escenarios de descuento."
+    },
+    "result": {
+      "en": "A 10% simulated discount on Classic Coffee raised units but reduced both portfolio revenue and contribution.",
+      "es": "Un descuento simulado del 10% en café clásico aumentó las unidades, pero redujo tanto los ingresos como la contribución del portafolio."
+    },
+    "limitations": {
+      "en": "Synthetic data and costs; assumed cross-price elasticities. The scenario is not an observed promotion result or a recommendation for a real market.",
+      "es": "Datos y costos sintéticos; elasticidades cruzadas supuestas. El escenario no es un resultado observado ni una recomendación para un mercado real."
+    },
+    "links": [
+      {
+        "label": {
+          "en": "Read the case",
+          "es": "Leer el caso"
+        },
+        "url": "https://github.com/carlos-segura-mx/beverage-commercial-decision-lab"
+      },
+      {
+        "label": {
+          "en": "Explore the dashboard",
+          "es": "Explorar el tablero"
+        },
+        "url": "https://beverage-commercial-decision-lab-k9yerefuyjpyvgpjke7zny.streamlit.app/"
+      }
+    ],
+    "media": [],
+    "exhibit_html": "<figure class=\"exhibit\"><h4 data-en=\"Scenario: 10% discount on Classic Coffee\" data-es=\"Escenario: 10% de descuento en café clásico\">Scenario: 10% discount on Classic Coffee</h4><div class=\"divbar\"><div class=\"divrow\"><span data-en=\"Units\" data-es=\"Unidades\">Units</span><div class=\"divtrack\"><i class=\"\" style=\"left:50.0000%;width:32.3333%\"></i></div><b>+1.94%</b></div><div class=\"divrow\"><span data-en=\"Revenue\" data-es=\"Ingresos\">Revenue</span><div class=\"divtrack\"><i class=\"neg\" style=\"left:42.0000%;width:8.0000%\"></i></div><b>-0.48%</b></div><div class=\"divrow\"><span data-en=\"Contribution\" data-es=\"Contribución\">Contribution</span><div class=\"divtrack\"><i class=\"neg\" style=\"left:6.8333%;width:43.1667%\"></i></div><b>-2.59%</b></div></div><figcaption data-en=\"Portfolio change versus unchanged prices. Synthetic scenario. Bars share a −3% to +3% scale.\" data-es=\"Cambio del portafolio frente a precios sin modificar. Escenario sintético. Escala común de −3% a +3%.\">Portfolio change versus unchanged prices. Synthetic scenario. Bars share a −3% to +3% scale.</figcaption></figure>",
+    "review_note": "Existing public repository; external dashboard availability and final visual QA still require verification."
+  },
+  {
+    "id": "VE-01",
+    "slug": "interview-shorts",
+    "collection": "video",
+    "status": "draft",
+    "title": {
+      "en": "Interview repurposing: three Shorts",
+      "es": "Reutilización de entrevistas: tres Shorts"
+    },
+    "category": {
+      "en": "Independent practice",
+      "es": "Práctica independiente"
+    },
+    "description": {
+      "en": "",
+      "es": ""
+    },
+    "result": {
+      "en": "",
+      "es": ""
+    },
+    "limitations": {
+      "en": "",
+      "es": ""
+    },
+    "links": [],
+    "media": [],
+    "review_note": "Pending execution, rights review and QA. Publish only after validation.",
+    "thumbnail": "",
+    "qa_approved": false,
+    "rights_approved": false,
+    "attribution": {
+      "en": "",
+      "es": ""
+    }
+  },
+  {
+    "id": "VE-02",
+    "slug": "youtube-podcast",
+    "collection": "video",
+    "status": "draft",
+    "title": {
+      "en": "YouTube and multicamera podcast editing",
+      "es": "Edición de YouTube y podcast multicámara"
+    },
+    "category": {
+      "en": "Independent practice",
+      "es": "Práctica independiente"
+    },
+    "description": {
+      "en": "",
+      "es": ""
+    },
+    "result": {
+      "en": "",
+      "es": ""
+    },
+    "limitations": {
+      "en": "",
+      "es": ""
+    },
+    "links": [],
+    "media": [],
+    "review_note": "Pending execution, rights review and QA. Publish only after validation.",
+    "thumbnail": "",
+    "qa_approved": false,
+    "rights_approved": false,
+    "attribution": {
+      "en": "",
+      "es": ""
+    }
+  },
+  {
+    "id": "VE-03",
+    "slug": "product-video-ads",
+    "collection": "video",
+    "status": "draft",
+    "title": {
+      "en": "Product video ads",
+      "es": "Anuncios audiovisuales de producto"
+    },
+    "category": {
+      "en": "Independent practice",
+      "es": "Práctica independiente"
+    },
+    "description": {
+      "en": "",
+      "es": ""
+    },
+    "result": {
+      "en": "",
+      "es": ""
+    },
+    "limitations": {
+      "en": "",
+      "es": ""
+    },
+    "links": [],
+    "media": [],
+    "review_note": "Pending execution, rights review and QA. Publish only after validation.",
+    "thumbnail": "",
+    "qa_approved": false,
+    "rights_approved": false,
+    "attribution": {
+      "en": "",
+      "es": ""
+    }
+  },
+  {
+    "id": "VE-04",
+    "slug": "software-tutorial",
+    "collection": "video",
+    "status": "draft",
+    "title": {
+      "en": "Software tutorial editing",
+      "es": "Edición de tutoriales de software"
+    },
+    "category": {
+      "en": "Independent practice",
+      "es": "Práctica independiente"
+    },
+    "description": {
+      "en": "",
+      "es": ""
+    },
+    "result": {
+      "en": "",
+      "es": ""
+    },
+    "limitations": {
+      "en": "",
+      "es": ""
+    },
+    "links": [],
+    "media": [],
+    "review_note": "Pending execution, rights review and QA. Publish only after validation.",
+    "thumbnail": "",
+    "qa_approved": false,
+    "rights_approved": false,
+    "attribution": {
+      "en": "",
+      "es": ""
+    }
+  },
+  {
+    "id": "CV-01",
+    "slug": "social-media-kit",
+    "collection": "design",
+    "status": "draft",
+    "title": {
+      "en": "Social media design kit",
+      "es": "Kit de diseño para redes sociales"
+    },
+    "category": {
+      "en": "Independent practice",
+      "es": "Práctica independiente"
+    },
+    "description": {
+      "en": "",
+      "es": ""
+    },
+    "result": {
+      "en": "",
+      "es": ""
+    },
+    "limitations": {
+      "en": "",
+      "es": ""
+    },
+    "links": [],
+    "media": [],
+    "review_note": "Pending execution, rights review and QA. Publish only after validation.",
+    "thumbnail": "",
+    "qa_approved": false,
+    "rights_approved": false,
+    "attribution": {
+      "en": "",
+      "es": ""
+    }
+  },
+  {
+    "id": "CV-02",
+    "slug": "presentation-redesign",
+    "collection": "design",
+    "status": "draft",
+    "title": {
+      "en": "Business presentation redesign",
+      "es": "Rediseño de presentaciones empresariales"
+    },
+    "category": {
+      "en": "Independent practice",
+      "es": "Práctica independiente"
+    },
+    "description": {
+      "en": "",
+      "es": ""
+    },
+    "result": {
+      "en": "",
+      "es": ""
+    },
+    "limitations": {
+      "en": "",
+      "es": ""
+    },
+    "links": [],
+    "media": [],
+    "review_note": "Pending execution, rights review and QA. Publish only after validation.",
+    "thumbnail": "",
+    "qa_approved": false,
+    "rights_approved": false,
+    "attribution": {
+      "en": "",
+      "es": ""
+    }
+  },
+  {
+    "id": "CV-03",
+    "slug": "workbook-design",
+    "collection": "design",
+    "status": "draft",
+    "title": {
+      "en": "Workbook and PDF design",
+      "es": "Diseño de workbook y PDF"
+    },
+    "category": {
+      "en": "Independent practice",
+      "es": "Práctica independiente"
+    },
+    "description": {
+      "en": "",
+      "es": ""
+    },
+    "result": {
+      "en": "",
+      "es": ""
+    },
+    "limitations": {
+      "en": "",
+      "es": ""
+    },
+    "links": [],
+    "media": [],
+    "review_note": "Pending execution, rights review and QA. Publish only after validation.",
+    "thumbnail": "",
+    "qa_approved": false,
+    "rights_approved": false,
+    "attribution": {
+      "en": "",
+      "es": ""
+    }
+  },
+  {
+    "id": "DO-01",
+    "slug": "data-entry-cleaning",
+    "collection": "operations",
+    "status": "draft",
+    "title": {
+      "en": "PDF data entry and CRM cleanup",
+      "es": "Captura de PDF y limpieza de CRM"
+    },
+    "category": {
+      "en": "Independent practice",
+      "es": "Práctica independiente"
+    },
+    "description": {
+      "en": "",
+      "es": ""
+    },
+    "result": {
+      "en": "",
+      "es": ""
+    },
+    "limitations": {
+      "en": "",
+      "es": ""
+    },
+    "links": [],
+    "media": [],
+    "review_note": "Pending execution, rights review and QA. Publish only after validation.",
+    "thumbnail": "",
+    "qa_approved": false,
+    "rights_approved": false,
+    "attribution": {
+      "en": "",
+      "es": ""
+    }
+  },
+  {
+    "id": "VA-01",
+    "slug": "virtual-assistant",
+    "collection": "operations",
+    "status": "draft",
+    "title": {
+      "en": "Virtual assistant workflow",
+      "es": "Flujo de asistencia virtual"
+    },
+    "category": {
+      "en": "Independent practice",
+      "es": "Práctica independiente"
+    },
+    "description": {
+      "en": "",
+      "es": ""
+    },
+    "result": {
+      "en": "",
+      "es": ""
+    },
+    "limitations": {
+      "en": "",
+      "es": ""
+    },
+    "links": [],
+    "media": [],
+    "review_note": "Pending execution, rights review and QA. Publish only after validation.",
+    "thumbnail": "",
+    "qa_approved": false,
+    "rights_approved": false,
+    "attribution": {
+      "en": "",
+      "es": ""
+    }
+  },
+  {
+    "id": "GS-01",
+    "slug": "google-sheets-tracker",
+    "collection": "operations",
+    "status": "draft",
+    "title": {
+      "en": "Google Sheets operations tracker",
+      "es": "Tracker operativo en Google Sheets"
+    },
+    "category": {
+      "en": "Independent practice",
+      "es": "Práctica independiente"
+    },
+    "description": {
+      "en": "",
+      "es": ""
+    },
+    "result": {
+      "en": "",
+      "es": ""
+    },
+    "limitations": {
+      "en": "",
+      "es": ""
+    },
+    "links": [],
+    "media": [],
+    "review_note": "Pending execution, rights review and QA. Publish only after validation.",
+    "thumbnail": "",
+    "qa_approved": false,
+    "rights_approved": false,
+    "attribution": {
+      "en": "",
+      "es": ""
+    }
+  }
+]
